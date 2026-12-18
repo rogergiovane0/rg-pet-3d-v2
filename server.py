@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
-ROOT = Path(__file__).resolve().parent / 'public'
+ROOT = Path(__file__).resolve().parent
 
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
